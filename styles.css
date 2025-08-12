@@ -1,0 +1,118 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f9f9f9;
+  color: #333;
+}
+
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+   justify-content: center;
+
+  /* apariencia de botón */
+   background: linear-gradient(135deg, #1f2937, #374151); 
+  color: white;
+  padding: 20px 40px;
+  border-radius: 50px; /* esquinas redondeadas */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  cursor: pointer;
+  height: 100%;
+
+  /* transición para el hover */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+main:hover {
+   background: linear-gradient(135deg, #111827, #1f2937);
+  transform: translateY(-3px);
+}
+.carousel {
+  display: flex;
+  align-items: center;
+  position: relative;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.carousel-viewport {
+  overflow: hidden;
+  width: 90%;
+}
+
+h1 {
+  text-align: center;
+   font-size: 5rem;
+   color: white
+}
+
+.carousel-content {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+.card {
+  min-width: 300px;
+  margin: 0 15px;
+  padding: 15px;
+  background: #ffffff;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.icon {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+}
+.carousel-btn {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.controls {
+  margin-top: 10px;
+  color: white
+}
+.name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 15px 0 10px;
+}
+
+.link a {
+  text-decoration: none;
+  color: #ff1493;
+  font-weight: bold;
+}
+
+.link a:hover {
+  text-decoration: underline;
+}
+
+.carousel-btn {
+  background-color: rgba(255, 20, 147, 0.8);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  transition: background-color 0.3s ease;
+}
+
+.carousel-btn:hover {
+  background-color: rgba(255, 20, 147, 1);
+}
